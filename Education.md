@@ -1,15 +1,15 @@
 # Education
 
-## Elementary School
+### Elementary School
 - Ostmann Elementary
 
-## Middle School
+### Middle School
 - Fort Zumwalt West Middle School
 
-## High School
+### High School
 - Fort Zumwalt West High School
 
-## College
+### College
 - Saint Charles Community College (1.5 Years)
 - University of Missouri - Columbia (Current)
 
