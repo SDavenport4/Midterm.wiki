@@ -19,4 +19,4 @@ I always am wanting to learn new things and expand my knowledge, so I spend a lo
 ### Gaming
 Another big hobby of mine is Gaming. I typically only play one game at a time until I am bored of it. I used to be a console gamer, until I bought a PC, and then I have not gone back to console since. Currently, my game of choice is Valorant. I am so invested into the game, that I am actually a member of the Club Valorant team here at Mizzou.
 
-![Valorant](valorant.png)
+![Valorant](/valorant.png)
